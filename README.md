@@ -1,3 +1,5 @@
+
+
 # mamba-ssm
 
 Optimized inference-only implementation of [Mamba](#references) [1] written in Rust.
@@ -34,7 +36,7 @@ framework.
 
 ## Getting Started
 
-1. Prepare a Mamba safetensors model, config.json, and tokenizer.json and move these to the `/.models` directory.
+1. Prepare a Mamba safetensors model, config.json, and tokenizer.json and move these to the `./models` directory.
    - Run `./download.sh` to download [mamba-2.8b-slimpj](https://huggingface.co/state-spaces/mamba-2.8b-slimpj/tree/refs%2Fpr%2F1) and the tokenizer from [gpt-neox-20b](https://huggingface.co/EleutherAI/gpt-neox-20b/blob/main/tokenizer.json)
 2. [Install Rust](https://www.rust-lang.org), then run:
 
